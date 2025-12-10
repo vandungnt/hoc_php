@@ -1,0 +1,79 @@
+body {
+  font-family: Georgia, "Times New Roman", Times, serif;
+  background-color: rgb(235, 204, 232);
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  height: 100vh;
+
+  text-align: center;
+}
+
+.sig {
+  background-color: rgb(101, 179, 184);
+  width: 380px;
+
+  padding: 30px 40px;
+  border-radius: 20px;
+}
+
+#dangnhap {
+  font-size: 32px;
+  font-weight: bold;
+  margin-bottom: 20px;
+  color: #050808;
+}
+
+#message {
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.error {
+  color: red;
+}
+
+.success {
+  color: green;
+}
+
+#username,
+#password {
+  width: 80%;
+  padding: 12px;
+  margin: 10px 0;
+
+  
+  font-size: 16px;
+}
+
+#username:focus,
+#password:focus {
+  outline: none;
+  border-color: #5d57b9;
+}
+
+#submit {
+  width: 60%;
+  padding: 12px;
+
+  font-family: Georgia, "Times New Roman", Times, serif;
+
+  background-color: #2e5896;
+  color: white;
+  border: none;
+
+  border-radius: 20px;
+  margin-top: 15px;
+
+  font-size: 17px;
+  font-weight: bold;
+
+  margin: 15px;
+}
+
+#submit:hover {
+  background-color: #5547a9;
+}

@@ -1,0 +1,66 @@
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+        <button id = "btn Text" onclick = "alert('Hello')">Xin chào</button>
+
+</body>
+</html> -->
+<body>
+        <button id = "btn Text" onclick = "alert('Hello')">Xin chào</button>
+        <button id ="myButton">Nhấn vào đây</button>
+<script>
+    document.getElementById("myButton").onclick = function(){
+        alert("Sự kện đã được kích hoạt");
+        }
+</script>
+
+<form id = "myForm">
+<input type ="text" id="name" placeholder="Nhập tên">
+<button type="submit"> Gửi</button>
+</form>
+<script>
+    document.getElementById("myForm")
+    .addEventListener("submit", function(event){
+          let name = document.getElementById("name").value;
+          if (name ===""){
+            alert("Vui lòng nhập tên!");
+            event.preventDefault(); //ngăn chặn gửi form
+            }
+        });
+</script>
+</body>
+<!-- <head>
+    <scrip lang ="javascript">
+        alert("Hello World");
+    </scrip>
+</head> -->
+
+<!-- <head> 
+    <script language = "javascript" src="demo.js"></script>
+</head> -->
+<!-- <script>
+    var x ="Lập trình web"; //string
+    x = 10; //number
+
+    var y = "20";
+    var z = x + y;
+
+    var n = parseInt("50");
+</script> -->
+
+<!-- Hàm mũi tên 
+let func = (arg1, arg2, ...) => expression
+vd:
+let add = (a,b) => a+b; -->
+
+
+
+
+
+
+
